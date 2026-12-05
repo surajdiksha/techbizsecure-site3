@@ -1,15 +1,15 @@
 {
     "ok": true,
-    "generated_at": "2026-12-03T22:44:58+00:00",
-    "next_update": "2026-12-04T22:44:58+00:00",
-    "total": 100,
+    "generated_at": "2026-12-05T05:30:44+00:00",
+    "next_update": "2026-12-06T05:30:44+00:00",
+    "total": 95,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 43,
-        "kev_total": 1811,
+        "critical_total": 37,
+        "kev_total": 1814,
         "sources": [
             "CISA KEV",
             "NVD/NIST",
@@ -17,6 +17,18 @@
         ]
     },
     "threats": [
+        {
+            "title": "CVE-2026-144884",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
+            "cve": "CVE-2026-144884",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-04T21:17:56.150",
+            "fromNVD": true
+        },
         {
             "title": "CVE-2026-13136",
             "severity": "critical",
@@ -27,42 +39,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-03T02:18:53.950",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-19216",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-            "cve": "CVE-2026-19216",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-03T07:17:29.120",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-19215",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-            "cve": "CVE-2026-19215",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-03T07:17:28.940",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-19214",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-            "cve": "CVE-2026-19214",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-03T07:17:28.730",
             "fromNVD": true
         },
         {
@@ -78,39 +54,51 @@
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-142475",
+            "title": "CVE-2026-80325",
             "severity": "critical",
             "category": "vulnerability",
-            "summary": "A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_init Service. Executing a manipulation can lead to improper privilege management. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contact",
-            "cve": "CVE-2026-142475",
+            "summary": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a config",
+            "cve": "CVE-2026-80325",
             "score": 9.9000000000000003552713678800500929355621337890625,
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
-            "ts": "2026-12-03T01:17:53.490",
+            "ts": "2026-12-02T21:18:17.430",
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-108183",
+            "title": "CVE-2026-145055",
             "severity": "critical",
             "category": "vulnerability",
-            "summary": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced Job Scheduler for i. By sending specially crafted network requests to the service, a bad actor could exploit this vulnerability to execute arbitrary operating system commands.",
-            "cve": "CVE-2026-108183",
+            "summary": "PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code, praisonai-deploy, praisonai-mcp and praisonai-sandbox before 0.2.0 have insecure defaults: built-in servers may bind all interfaces or accept requests without a token, file and fetch helpers lack confinement and private-address checks, and project config files",
+            "cve": "CVE-2026-145055",
             "score": 9.800000000000000710542735760100185871124267578125,
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
-            "ts": "2026-12-03T21:17:52.920",
+            "ts": "2026-12-04T17:19:35.507",
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-143966",
+            "title": "CVE-2026-145051",
             "severity": "critical",
             "category": "vulnerability",
-            "summary": "Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route. Attackers can send a PHP file as the 'audio' parameter with an audio Content-Type, bypassing disabled type checks, then request it from wp-content/uploads to execute code as the web server user.",
-            "cve": "CVE-2026-143966",
+            "summary": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's username can POST credentials to login.json.php to take over AVideo accounts, including administrators.",
+            "cve": "CVE-2026-145051",
             "score": 9.800000000000000710542735760100185871124267578125,
             "affected": "PHP",
             "source": "NVD/NIST",
-            "ts": "2026-12-03T14:19:13.973",
+            "ts": "2026-12-04T17:19:33.107",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-145040",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER BY clause. Attackers can extract users.recoverPass password reset tokens to take over any account with a publicly listed video, including administrators.",
+            "cve": "CVE-2026-145040",
+            "score": 9.800000000000000710542735760100185871124267578125,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-04T17:19:29.580",
             "fromNVD": true
         },
         {
@@ -136,6 +124,19 @@
             "source": "NVD/NIST",
             "ts": "2026-12-03T07:17:24.770",
             "fromNVD": true
+        },
+        {
+            "title": "Cl0p MOVEit Data Extortion",
+            "severity": "critical",
+            "category": "ransomware",
+            "summary": "Cl0p continues extorting organizations via MOVEit Transfer exploitation, with 2,700+ confirmed victims. Data leak sites remain active.",
+            "cve": "CVE-2023-34362",
+            "affected": "MOVEit Transfer / GoAnywhere",
+            "source": "Mandiant",
+            "ts": "Active 2025",
+            "score": 9.800000000000000710542735760100185871124267578125,
+            "fromKEV": true,
+            "ransomware": true
         }
     ],
     "docs": "https://livecve.com/livecve/api-docs"
