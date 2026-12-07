@@ -1,12 +1,12 @@
 {
     "ok": true,
-    "generated_at": "2026-12-06T06:08:46+00:00",
-    "next_update": "2026-12-07T06:08:46+00:00",
+    "generated_at": "2026-12-07T06:14:58+00:00",
+    "next_update": "2026-12-08T06:14:58+00:00",
     "summary": {
-        "total_threats": 107,
-        "critical": 49,
+        "total_threats": 116,
+        "critical": 58,
         "high": 57,
-        "cves_tracked": 100,
+        "cves_tracked": 109,
         "kev_total": 1814,
         "kev_ransomware": 362,
         "sources": [
@@ -16,12 +16,6 @@
         ]
     },
     "history_30d": {
-        "2026-11-07": {
-            "total": 172,
-            "critical": 109,
-            "kev": 1769,
-            "ran_at": "2026-11-07T19:31:46+00:00"
-        },
         "2026-11-08": {
             "total": 183,
             "critical": 120,
@@ -191,10 +185,16 @@
             "ran_at": "2026-12-05T18:07:58+00:00"
         },
         "2026-12-06": {
-            "total": 107,
-            "critical": 49,
+            "total": 104,
+            "critical": 46,
             "kev": 1814,
-            "ran_at": "2026-12-06T06:08:46+00:00"
+            "ran_at": "2026-12-06T18:09:12+00:00"
+        },
+        "2026-12-07": {
+            "total": 116,
+            "critical": 58,
+            "kev": 1814,
+            "ran_at": "2026-12-07T06:14:58+00:00"
         }
     }
 }
