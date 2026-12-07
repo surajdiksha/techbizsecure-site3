@@ -1,14 +1,14 @@
 {
     "ok": true,
-    "generated_at": "2026-12-06T06:08:46+00:00",
-    "next_update": "2026-12-07T06:08:46+00:00",
-    "total": 107,
+    "generated_at": "2026-12-07T06:14:58+00:00",
+    "next_update": "2026-12-08T06:14:58+00:00",
+    "total": 116,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 49,
+        "critical_total": 58,
         "kev_total": 1814,
         "sources": [
             "CISA KEV",
@@ -17,6 +17,78 @@
         ]
     },
     "threats": [
+        {
+            "title": "CVE-2026-145858",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used.",
+            "cve": "CVE-2026-145858",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-07T04:17:15.530",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-145771",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks.",
+            "cve": "CVE-2026-145771",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-07T01:17:31.980",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-145770",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. The manipulation of the argument repeaterSSID leads to command injection. The attack can be initiated remotely. The exploit is publicly available and might be used.",
+            "cve": "CVE-2026-145770",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-07T01:17:31.663",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-145769",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized.",
+            "cve": "CVE-2026-145769",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-07T01:17:31.363",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-145768",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFWupgrade. Performing a manipulation of the argument tftpsIP results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
+            "cve": "CVE-2026-145768",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-07T00:18:34.837",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-145767",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the public and may be used.",
+            "cve": "CVE-2026-145767",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-07T00:18:34.550",
+            "fromNVD": true
+        },
         {
             "title": "CVE-2026-145672",
             "severity": "critical",
@@ -63,78 +135,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-05T16:18:28.053",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-144988",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
-            "cve": "CVE-2026-144988",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-05T16:18:27.787",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-144884",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
-            "cve": "CVE-2026-144884",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-04T21:17:56.150",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-13136",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-            "cve": "CVE-2026-13136",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-03T02:18:53.950",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-144993",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used.",
-            "cve": "CVE-2026-144993",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-05T17:17:25.827",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-144991",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.",
-            "cve": "CVE-2026-144991",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-05T17:17:25.487",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-144937",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
-            "cve": "CVE-2026-144937",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-05T15:17:33.103",
             "fromNVD": true
         }
     ],
