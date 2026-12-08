@@ -1,15 +1,15 @@
 {
     "ok": true,
-    "generated_at": "2026-12-07T06:14:58+00:00",
-    "next_update": "2026-12-08T06:14:58+00:00",
-    "total": 116,
+    "generated_at": "2026-12-08T07:10:55+00:00",
+    "next_update": "2026-12-09T07:10:55+00:00",
+    "total": 112,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 58,
-        "kev_total": 1814,
+        "critical_total": 57,
+        "kev_total": 1815,
         "sources": [
             "CISA KEV",
             "NVD/NIST",
@@ -17,6 +17,54 @@
         ]
     },
     "threats": [
+        {
+            "title": "CVE-2026-146731",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remote. The exploit is now public and may be used. This vulnerability only affects products that are no longer supported by t",
+            "cve": "CVE-2026-146731",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-08T02:18:51.130",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-120171",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
+            "cve": "CVE-2026-120171",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-08T02:18:38.223",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-145893",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the function ExecuteOneAccept of the file aoni_ipc of the component mydlink StreamProxy. Performing a manipulation of the argument Content-Length results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+            "cve": "CVE-2026-145893",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-07T15:22:42.057",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-145892",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+            "cve": "CVE-2026-145892",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-07T15:22:41.770",
+            "fromNVD": true
+        },
         {
             "title": "CVE-2026-145858",
             "severity": "critical",
@@ -42,18 +90,6 @@
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-145770",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. The manipulation of the argument repeaterSSID leads to command injection. The attack can be initiated remotely. The exploit is publicly available and might be used.",
-            "cve": "CVE-2026-145770",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-07T01:17:31.663",
-            "fromNVD": true
-        },
-        {
             "title": "CVE-2026-145769",
             "severity": "critical",
             "category": "vulnerability",
@@ -63,18 +99,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-07T01:17:31.363",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-145768",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFWupgrade. Performing a manipulation of the argument tftpsIP results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
-            "cve": "CVE-2026-145768",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-07T00:18:34.837",
             "fromNVD": true
         },
         {
@@ -90,18 +114,6 @@
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-145672",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/s",
-            "cve": "CVE-2026-145672",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-06T01:18:30.943",
-            "fromNVD": true
-        },
-        {
             "title": "CVE-2026-145650",
             "severity": "critical",
             "category": "vulnerability",
@@ -111,18 +123,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-06T01:18:27.100",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-144994",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
-            "cve": "CVE-2026-144994",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-05T18:17:13.453",
             "fromNVD": true
         },
         {
