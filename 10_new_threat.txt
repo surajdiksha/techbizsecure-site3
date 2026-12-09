@@ -1,14 +1,14 @@
 {
     "ok": true,
-    "generated_at": "2026-12-08T07:10:55+00:00",
-    "next_update": "2026-12-09T07:10:55+00:00",
-    "total": 112,
+    "generated_at": "2026-12-09T08:03:34+00:00",
+    "next_update": "2026-12-10T08:03:34+00:00",
+    "total": 129,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 57,
+        "critical_total": 66,
         "kev_total": 1815,
         "sources": [
             "CISA KEV",
@@ -17,18 +17,6 @@
         ]
     },
     "threats": [
-        {
-            "title": "CVE-2026-146731",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remote. The exploit is now public and may be used. This vulnerability only affects products that are no longer supported by t",
-            "cve": "CVE-2026-146731",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-08T02:18:51.130",
-            "fromNVD": true
-        },
         {
             "title": "CVE-2026-120171",
             "severity": "critical",
@@ -135,6 +123,18 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-05T16:18:28.053",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-144884",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
+            "cve": "CVE-2026-144884",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-04T21:17:56.150",
             "fromNVD": true
         }
     ],
