@@ -1,7 +1,7 @@
 {
     "ok": true,
     "source": "CISA Known Exploited Vulnerabilities Catalog",
-    "fetched_at": "2026-12-08T07:10:50+00:00",
+    "fetched_at": "2026-12-09T08:03:25+00:00",
     "total": 1815,
     "returned": 10,
     "offset": 0,
