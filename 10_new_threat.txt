@@ -1,14 +1,14 @@
 {
     "ok": true,
-    "generated_at": "2026-12-12T13:58:06+00:00",
-    "next_update": "2026-12-13T13:58:06+00:00",
-    "total": 108,
+    "generated_at": "2026-12-13T08:44:11+00:00",
+    "next_update": "2026-12-14T08:44:11+00:00",
+    "total": 116,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 48,
+        "critical_total": 54,
         "kev_total": 1826,
         "sources": [
             "CISA KEV",
@@ -17,6 +17,42 @@
         ]
     },
     "threats": [
+        {
+            "title": "CVE-2026-150458",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did n",
+            "cve": "CVE-2026-150458",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-13T02:18:03.613",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-150454",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosu",
+            "cve": "CVE-2026-150454",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-13T02:18:02.543",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-150421",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+            "cve": "CVE-2026-150421",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-12T17:19:19.910",
+            "fromNVD": true
+        },
         {
             "title": "CVE-2026-149309",
             "severity": "critical",
@@ -54,6 +90,42 @@
             "fromNVD": true
         },
         {
+            "title": "CVE-2026-130877",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An attacker can use this intercepted credential to access sensitive cluster data and obtain full cluster a",
+            "cve": "CVE-2026-130877",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-12T19:19:44.563",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-150684",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or call /internal/sql during startup to gain unrestricted server control.",
+            "cve": "CVE-2026-150684",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-12T17:19:30.303",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-150683",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.",
+            "cve": "CVE-2026-150683",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-12T17:19:30.110",
+            "fromNVD": true
+        },
+        {
             "title": "CVE-2026-150350",
             "severity": "critical",
             "category": "vulnerability",
@@ -63,78 +135,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-11T20:18:36.160",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-150346",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "Incus before 7.7.0 fails to enforce the block.create_options restriction on instance root volumes, allowing restricted project users to pass arguments to a root-run filesystem formatter. Attackers can set the option through root disk initial. values, crafted instance backups, or migration source volume configuration to read host files on block-backed pools.",
-            "cve": "CVE-2026-150346",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-11T20:18:35.283",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-150342",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked TLS clients to gain unrestricted access to the server. Attackers can renew certificates mid-request, edit their own project restrictions, or spoof cluster forwarding identity headers to obtain root-equivalent control of every project and instance.",
-            "cve": "CVE-2026-150342",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-11T20:18:34.470",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-150340",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "Incus before 7.7.0 contains a path traversal and symlink-following vulnerability that allows project-scoped clients to read and write arbitrary host files as root through backups, image publishing, storage volumes and migration. Attackers can swap directories for symlinks during volume walks, abuse unvalidated image fingerprints or snapshot names, or race unpacks to fully compromise the host and i",
-            "cve": "CVE-2026-150340",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-11T20:18:34.023",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-150338",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "Incus before 7.7.0 contains a configuration injection vulnerability that allows clients to bypass project restrictions by shipping a liblxc configuration file in an image or backup volume. Attackers can create a container from a crafted image, even in restricted projects, or race profile renames to store raw.lxc and run commands as root on the host.",
-            "cve": "CVE-2026-150338",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-11T20:18:33.543",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-150336",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "Incus before 7.7.0 contains a file API and SFTP helper that enters an instance's root filesystem before the C library finishes initializing, so locale and name service modules are loaded from instance-controlled files by a root process on the host. A project-restricted client can push a crafted shared object into a container or custom volume and list a directory to run code as root on the host; wi",
-            "cve": "CVE-2026-150336",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-11T20:18:32.707",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-150320",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import images or backups containing block or character device nodes, then use file pull or push to access host disks and take over the host.",
-            "cve": "CVE-2026-150320",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-11T20:18:24.633",
             "fromNVD": true
         }
     ],
