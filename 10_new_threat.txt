@@ -1,14 +1,14 @@
 {
     "ok": true,
-    "generated_at": "2026-12-13T08:44:11+00:00",
-    "next_update": "2026-12-14T08:44:11+00:00",
-    "total": 116,
+    "generated_at": "2026-12-14T11:08:37+00:00",
+    "next_update": "2026-12-15T11:08:37+00:00",
+    "total": 123,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 54,
+        "critical_total": 61,
         "kev_total": 1826,
         "sources": [
             "CISA KEV",
@@ -17,6 +17,18 @@
         ]
     },
     "threats": [
+        {
+            "title": "CVE-2026-150795",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public and could be used.",
+            "cve": "CVE-2026-150795",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-14T05:19:35.413",
+            "fromNVD": true
+        },
         {
             "title": "CVE-2026-150458",
             "severity": "critical",
@@ -90,6 +102,30 @@
             "fromNVD": true
         },
         {
+            "title": "CVE-2026-150804",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the function createStateIO of the file src/state-io.cts of the component gsd-mcp-server. The manipulation of the argument path results in path traversal. The attack may be performed from remote. The exploit has been released to the public and may be used for attacks. The patch is identified as 96844df6e5c5e9adab0d9",
+            "cve": "CVE-2026-150804",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-14T07:19:00.320",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-150737",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been published and may be used.",
+            "cve": "CVE-2026-150737",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-13T18:17:35.610",
+            "fromNVD": true
+        },
+        {
             "title": "CVE-2026-130877",
             "severity": "critical",
             "category": "vulnerability",
@@ -99,42 +135,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-12T19:19:44.563",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-150684",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or call /internal/sql during startup to gain unrestricted server control.",
-            "cve": "CVE-2026-150684",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-12T17:19:30.303",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-150683",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers claiming local administrator identity, passing permission checks and gaining unrestricted cluster access.",
-            "cve": "CVE-2026-150683",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-12T17:19:30.110",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-150350",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "Incus before 7.7.0 contains an authorization bypass vulnerability that allows restricted clients to create custom volumes in the default project by importing instance backups declaring dependent disk volumes. Attackers in projects with features.storage.volumes disabled can bypass project restrictions, including block.create_options passed to the filesystem formatter running as root on block storag",
-            "cve": "CVE-2026-150350",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-11T20:18:36.160",
             "fromNVD": true
         }
     ],
