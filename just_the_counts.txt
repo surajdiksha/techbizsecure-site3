@@ -1,14 +1,14 @@
 {
     "ok": true,
-    "generated_at": "2026-12-14T11:08:37+00:00",
-    "next_update": "2026-12-15T11:08:37+00:00",
+    "generated_at": "2026-12-15T18:22:36+00:00",
+    "next_update": "2026-12-16T18:22:36+00:00",
     "summary": {
-        "total_threats": 123,
-        "critical": 61,
-        "high": 61,
-        "cves_tracked": 116,
-        "kev_total": 1826,
-        "kev_ransomware": 364,
+        "total_threats": 128,
+        "critical": 70,
+        "high": 57,
+        "cves_tracked": 121,
+        "kev_total": 1828,
+        "kev_ransomware": 366,
         "sources": [
             "CISA KEV",
             "NVD/NIST",
@@ -16,12 +16,6 @@
         ]
     },
     "history_30d": {
-        "2026-11-15": {
-            "total": 121,
-            "critical": 57,
-            "kev": 1781,
-            "ran_at": "2026-11-15T18:44:11+00:00"
-        },
         "2026-11-16": {
             "total": 107,
             "critical": 44,
@@ -191,10 +185,16 @@
             "ran_at": "2026-12-13T22:15:38+00:00"
         },
         "2026-12-14": {
-            "total": 123,
-            "critical": 61,
+            "total": 125,
+            "critical": 67,
             "kev": 1826,
-            "ran_at": "2026-12-14T11:08:49+00:00"
+            "ran_at": "2026-12-14T23:25:56+00:00"
+        },
+        "2026-12-15": {
+            "total": 128,
+            "critical": 70,
+            "kev": 1828,
+            "ran_at": "2026-12-15T18:22:36+00:00"
         }
     }
 }
