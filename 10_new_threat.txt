@@ -1,1 +1,1 @@
-<html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fapi%2Fthreats.php%3Flimit%3D10&y=ipr:3.42.157.47:1797361434.500"></meta></head></html>
+<html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fapi%2Fthreats.php%3Flimit%3D10&y=ipr:3.42.157.168:1797420433.955"></meta></head></html>
