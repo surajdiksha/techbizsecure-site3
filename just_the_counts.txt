@@ -1,13 +1,13 @@
 {
     "ok": true,
-    "generated_at": "2026-12-17T03:00:15+00:00",
-    "next_update": "2026-12-18T03:00:15+00:00",
+    "generated_at": "2026-12-18T04:16:35+00:00",
+    "next_update": "2026-12-19T04:16:35+00:00",
     "summary": {
-        "total_threats": 122,
-        "critical": 58,
+        "total_threats": 125,
+        "critical": 61,
         "high": 63,
-        "cves_tracked": 115,
-        "kev_total": 1850,
+        "cves_tracked": 118,
+        "kev_total": 1853,
         "kev_ransomware": 366,
         "sources": [
             "CISA KEV",
@@ -16,12 +16,6 @@
         ]
     },
     "history_30d": {
-        "2026-11-18": {
-            "total": 110,
-            "critical": 52,
-            "kev": 1786,
-            "ran_at": "2026-11-18T21:05:09+00:00"
-        },
         "2026-11-19": {
             "total": 99,
             "critical": 42,
@@ -191,10 +185,16 @@
             "ran_at": "2026-12-16T20:41:59+00:00"
         },
         "2026-12-17": {
-            "total": 122,
-            "critical": 58,
-            "kev": 1850,
-            "ran_at": "2026-12-17T03:00:15+00:00"
+            "total": 121,
+            "critical": 57,
+            "kev": 1853,
+            "ran_at": "2026-12-17T22:00:17+00:00"
+        },
+        "2026-12-18": {
+            "total": 125,
+            "critical": 61,
+            "kev": 1853,
+            "ran_at": "2026-12-18T04:16:35+00:00"
         }
     }
 }
