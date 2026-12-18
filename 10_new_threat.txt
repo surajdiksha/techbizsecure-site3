@@ -1,1 +1,142 @@
-<html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fapi%2Fthreats.php%3Flimit%3D10&y=ipr:3.42.157.168:1797484631.420"></meta></head></html>
+{
+    "ok": true,
+    "generated_at": "2026-12-18T04:16:35+00:00",
+    "next_update": "2026-12-19T04:16:35+00:00",
+    "total": 125,
+    "returned": 10,
+    "offset": 0,
+    "limit": 10,
+    "filters": [],
+    "meta": {
+        "critical_total": 61,
+        "kev_total": 1853,
+        "sources": [
+            "CISA KEV",
+            "NVD/NIST",
+            "Curated Intel DB"
+        ]
+    },
+    "threats": [
+        {
+            "title": "CVE-2026-154860",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted ",
+            "cve": "CVE-2026-154860",
+            "score": 10,
+            "affected": "iOS",
+            "source": "NVD/NIST",
+            "ts": "2026-12-17T15:26:08.953",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-153405",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized.",
+            "cve": "CVE-2026-153405",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-16T14:20:10.170",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-153349",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of the file /goform/fast_setting_internet_set of the component httpd. Such manipulation of the argument mac/staticIp leads to os command injection. The attack may be performed from remote. The exploit has been disclosed publicly and may be used.",
+            "cve": "CVE-2026-153349",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-16T11:18:04.760",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-152164",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.",
+            "cve": "CVE-2026-152164",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-15T16:18:57.700",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-152163",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.",
+            "cve": "CVE-2026-152163",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-15T16:18:57.443",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-152160",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not res",
+            "cve": "CVE-2026-152160",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-15T15:18:17.557",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-151623",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+            "cve": "CVE-2026-151623",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-15T12:20:19.733",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-151621",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
+            "cve": "CVE-2026-151621",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-15T10:20:06.320",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-151302",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
+            "cve": "CVE-2026-151302",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-14T22:19:19.650",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-155182",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 1.5.1.7 is sufficient to fix this issue. You should ",
+            "cve": "CVE-2026-155182",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-18T01:17:51.150",
+            "fromNVD": true
+        }
+    ],
+    "docs": "https://livecve.com/livecve/api-docs"
+}
