@@ -1,15 +1,15 @@
 {
     "ok": true,
-    "generated_at": "2026-12-18T04:16:35+00:00",
-    "next_update": "2026-12-19T04:16:35+00:00",
-    "total": 125,
+    "generated_at": "2026-12-18T23:00:58+00:00",
+    "next_update": "2026-12-19T23:00:58+00:00",
+    "total": 122,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 61,
-        "kev_total": 1853,
+        "critical_total": 58,
+        "kev_total": 1861,
         "sources": [
             "CISA KEV",
             "NVD/NIST",
@@ -17,6 +17,18 @@
         ]
     },
     "threats": [
+        {
+            "title": "CVE-2026-155295",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
+            "cve": "CVE-2026-155295",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-18T11:17:57.683",
+            "fromNVD": true
+        },
         {
             "title": "CVE-2026-154860",
             "severity": "critical",
@@ -27,42 +39,6 @@
             "affected": "iOS",
             "source": "NVD/NIST",
             "ts": "2026-12-17T15:26:08.953",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-153405",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized.",
-            "cve": "CVE-2026-153405",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-16T14:20:10.170",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-153349",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of the file /goform/fast_setting_internet_set of the component httpd. Such manipulation of the argument mac/staticIp leads to os command injection. The attack may be performed from remote. The exploit has been disclosed publicly and may be used.",
-            "cve": "CVE-2026-153349",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-16T11:18:04.760",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-152164",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.",
-            "cve": "CVE-2026-152164",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-15T16:18:57.700",
             "fromNVD": true
         },
         {
@@ -78,18 +54,6 @@
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-152160",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not res",
-            "cve": "CVE-2026-152160",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-15T15:18:17.557",
-            "fromNVD": true
-        },
-        {
             "title": "CVE-2026-151623",
             "severity": "critical",
             "category": "vulnerability",
@@ -99,18 +63,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-15T12:20:19.733",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-151621",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
-            "cve": "CVE-2026-151621",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-15T10:20:06.320",
             "fromNVD": true
         },
         {
@@ -126,15 +78,63 @@
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-155182",
+            "title": "CVE-2026-155181",
             "severity": "critical",
             "category": "vulnerability",
-            "summary": "A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 1.5.1.7 is sufficient to fix this issue. You should ",
-            "cve": "CVE-2026-155182",
+            "summary": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. Upgrading to version 1.5.1.7 is recommended to address this issue. It is advisable to upgrad",
+            "cve": "CVE-2026-155181",
             "score": 9.9000000000000003552713678800500929355621337890625,
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
-            "ts": "2026-12-18T01:17:51.150",
+            "ts": "2026-12-18T01:17:50.880",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-154632",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration. Other audit paths involve restore ServiceAccounts with Secret and Pod-exec permissions, backup references and workload i",
+            "cve": "CVE-2026-154632",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-16T22:22:28.163",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-154329",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using its own cluster-wide privileges without verifying that the creator is authorized: it binds the cluster-wide metadata-reader ClusterRole (get, ",
+            "cve": "CVE-2026-154329",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-16T21:22:25.847",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-127583",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation Manager.  While the vulnerability is in Oracle Hyperion Calculation Manager, attacks may significantly impac",
+            "cve": "CVE-2026-127583",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-15T22:19:36.800",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-127506",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text.  While the vulnerability is in Oracle Text, attacks may significantly impact additi",
+            "cve": "CVE-2026-127506",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-15T22:19:24.523",
             "fromNVD": true
         }
     ],
