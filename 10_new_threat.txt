@@ -1,15 +1,15 @@
 {
     "ok": true,
-    "generated_at": "2026-12-22T04:24:17+00:00",
-    "next_update": "2026-12-23T04:24:17+00:00",
-    "total": 157,
+    "generated_at": "2026-12-22T23:41:46+00:00",
+    "next_update": "2026-12-23T23:41:46+00:00",
+    "total": 147,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 92,
-        "kev_total": 1861,
+        "critical_total": 82,
+        "kev_total": 1863,
         "sources": [
             "CISA KEV",
             "NVD/NIST",
@@ -18,39 +18,63 @@
     },
     "threats": [
         {
-            "title": "CVE-2026-156605",
+            "title": "CVE-2026-157089",
             "severity": "critical",
             "category": "vulnerability",
-            "summary": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can lead to backdoor. The attack can be launched remotely. The exploit has been published and may be used.",
-            "cve": "CVE-2026-156605",
+            "summary": "A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+            "cve": "CVE-2026-157089",
             "score": 10,
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
-            "ts": "2026-12-22T04:18:01.547",
+            "ts": "2026-12-22T20:19:25.900",
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-156603",
+            "title": "CVE-2026-156911",
             "severity": "critical",
             "category": "vulnerability",
-            "summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.",
-            "cve": "CVE-2026-156603",
+            "summary": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature. The attack may be launched remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respo",
+            "cve": "CVE-2026-156911",
             "score": 10,
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
-            "ts": "2026-12-22T04:18:00.973",
+            "ts": "2026-12-22T16:23:36.777",
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-156590",
+            "title": "CVE-2026-156901",
             "severity": "critical",
             "category": "vulnerability",
-            "summary": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.",
-            "cve": "CVE-2026-156590",
+            "summary": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL",
+            "cve": "CVE-2026-156901",
             "score": 10,
-            "affected": "PHP",
+            "affected": "Multiple platforms",
             "source": "NVD/NIST",
-            "ts": "2026-12-22T02:19:13.243",
+            "ts": "2026-12-22T15:18:35.953",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-156354",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
+            "cve": "CVE-2026-156354",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-22T13:19:22.483",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-156833",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function stun_udp_conn_req_handle of the file /sbin/tr069 of the component TR-069 CWMP Client. Executing a manipulation can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks.",
+            "cve": "CVE-2026-156833",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-22T10:18:02.317",
             "fromNVD": true
         },
         {
@@ -63,18 +87,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-22T01:18:08.760",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-156588",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
-            "cve": "CVE-2026-156588",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-22T01:18:08.493",
             "fromNVD": true
         },
         {
@@ -114,27 +126,15 @@
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-156245",
+            "title": "CVE-2026-155295",
             "severity": "critical",
             "category": "vulnerability",
-            "summary": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-            "cve": "CVE-2026-156245",
+            "summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
+            "cve": "CVE-2026-155295",
             "score": 10,
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
-            "ts": "2026-12-21T09:50:48.620",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-156226",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
-            "cve": "CVE-2026-156226",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-21T09:50:35.457",
+            "ts": "2026-12-18T11:17:57.683",
             "fromNVD": true
         }
     ],
