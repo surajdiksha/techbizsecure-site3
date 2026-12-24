@@ -1,15 +1,15 @@
 {
     "ok": true,
-    "generated_at": "2026-12-22T23:41:46+00:00",
-    "next_update": "2026-12-23T23:41:46+00:00",
-    "total": 147,
+    "generated_at": "2026-12-24T00:30:24+00:00",
+    "next_update": "2026-12-25T00:30:24+00:00",
+    "total": 145,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 82,
-        "kev_total": 1863,
+        "critical_total": 80,
+        "kev_total": 1867,
         "sources": [
             "CISA KEV",
             "NVD/NIST",
@@ -17,6 +17,66 @@
         ]
     },
     "threats": [
+        {
+            "title": "CVE-2026-159152",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private key and gain root on managed servers as fm_user.",
+            "cve": "CVE-2026-159152",
+            "score": 10,
+            "affected": "PHP",
+            "source": "NVD/NIST",
+            "ts": "2026-12-24T00:19:20.973",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-158540",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+            "cve": "CVE-2026-158540",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-23T17:18:16.250",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-158539",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+            "cve": "CVE-2026-158539",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-23T17:18:15.987",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-158537",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.",
+            "cve": "CVE-2026-158537",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-23T16:19:49.053",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-158535",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
+            "cve": "CVE-2026-158535",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-23T14:19:43.660",
+            "fromNVD": true
+        },
         {
             "title": "CVE-2026-157089",
             "severity": "critical",
@@ -42,18 +102,6 @@
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-156901",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL",
-            "cve": "CVE-2026-156901",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-22T15:18:35.953",
-            "fromNVD": true
-        },
-        {
             "title": "CVE-2026-156354",
             "severity": "critical",
             "category": "vulnerability",
@@ -63,42 +111,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-22T13:19:22.483",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-156833",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function stun_udp_conn_req_handle of the file /sbin/tr069 of the component TR-069 CWMP Client. Executing a manipulation can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks.",
-            "cve": "CVE-2026-156833",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-22T10:18:02.317",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-156589",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
-            "cve": "CVE-2026-156589",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-22T01:18:08.760",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-156587",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available and might be used.",
-            "cve": "CVE-2026-156587",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-22T01:18:08.230",
             "fromNVD": true
         },
         {
@@ -123,18 +135,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-21T15:38:01.850",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-155295",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
-            "cve": "CVE-2026-155295",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-18T11:17:57.683",
             "fromNVD": true
         }
     ],
