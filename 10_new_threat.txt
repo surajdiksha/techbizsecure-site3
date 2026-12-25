@@ -1,14 +1,14 @@
 {
     "ok": true,
-    "generated_at": "2026-12-24T00:30:24+00:00",
-    "next_update": "2026-12-25T00:30:24+00:00",
-    "total": 145,
+    "generated_at": "2026-12-25T01:09:06+00:00",
+    "next_update": "2026-12-26T01:09:06+00:00",
+    "total": 135,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 80,
+        "critical_total": 70,
         "kev_total": 1867,
         "sources": [
             "CISA KEV",
@@ -17,6 +17,18 @@
         ]
     },
     "threats": [
+        {
+            "title": "CVE-2026-159443",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and SSH private keys via buildconf.php and activate unapproved servers.",
+            "cve": "CVE-2026-159443",
+            "score": 10,
+            "affected": "PHP",
+            "source": "NVD/NIST",
+            "ts": "2026-12-24T14:19:41.143",
+            "fromNVD": true
+        },
         {
             "title": "CVE-2026-159152",
             "severity": "critical",
@@ -51,18 +63,6 @@
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
             "ts": "2026-12-23T17:18:15.987",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-158537",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.",
-            "cve": "CVE-2026-158537",
-            "score": 10,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-23T16:19:49.053",
             "fromNVD": true
         },
         {
