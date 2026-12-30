@@ -1,1 +1,142 @@
-<html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fapi%2Fthreats.php%3Flimit%3D10&y=ipr:3.42.157.136:1798526138.985"></meta></head></html>
+{
+    "ok": true,
+    "generated_at": "2026-12-30T03:00:11+00:00",
+    "next_update": "2026-12-31T03:00:11+00:00",
+    "total": 98,
+    "returned": 10,
+    "offset": 0,
+    "limit": 10,
+    "filters": [],
+    "meta": {
+        "critical_total": 48,
+        "kev_total": 1874,
+        "sources": [
+            "CISA KEV",
+            "NVD/NIST",
+            "Curated Intel DB"
+        ]
+    },
+    "threats": [
+        {
+            "title": "CVE-2026-161581",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
+            "cve": "CVE-2026-161581",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-30T00:19:15.360",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-161538",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+            "cve": "CVE-2026-161538",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-30T00:19:14.583",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-161531",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. TRENDnet confirmed that the TEW-673GRU has been EOL since 2012 and that there is no way for them to ",
+            "cve": "CVE-2026-161531",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-29T23:18:09.977",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-160180",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+            "cve": "CVE-2026-160180",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-27T14:19:39.937",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-158540",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+            "cve": "CVE-2026-158540",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-23T17:18:16.250",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-158539",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+            "cve": "CVE-2026-158539",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-23T17:18:15.987",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-161499",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_url results in os command injection. The attack can be launched remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not ",
+            "cve": "CVE-2026-161499",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-29T18:19:19.600",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-158533",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used.",
+            "cve": "CVE-2026-158533",
+            "score": 9.9000000000000003552713678800500929355621337890625,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-23T13:18:23.120",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2023-54432",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Attackers can compute a valid code offline from an account e-mail such as root@codefever.cn and submit it to resetPassword() to take over administrator accounts.",
+            "cve": "CVE-2023-54432",
+            "score": 9.800000000000000710542735760100185871124267578125,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-30T00:19:13.773",
+            "fromNVD": true
+        },
+        {
+            "title": "CVE-2026-89014",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the json_proc handler of the libseeds.so web-management library. The handler builds a cp shell command from the pid request field without quoting or validation and runs it through popen() before the requested operation is dispatched, and operation 552 of /cgi-bi",
+            "cve": "CVE-2026-89014",
+            "score": 9.800000000000000710542735760100185871124267578125,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2026-12-29T21:18:50.330",
+            "fromNVD": true
+        }
+    ],
+    "docs": "https://livecve.com/livecve/api-docs"
+}
