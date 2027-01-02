@@ -1,14 +1,14 @@
 {
     "ok": true,
-    "generated_at": "2027-01-01T06:01:11+00:00",
-    "next_update": "2027-01-02T06:01:11+00:00",
-    "total": 125,
+    "generated_at": "2027-01-02T00:30:31+00:00",
+    "next_update": "2027-01-03T00:30:31+00:00",
+    "total": 136,
     "returned": 10,
     "offset": 0,
     "limit": 10,
     "filters": [],
     "meta": {
-        "critical_total": 61,
+        "critical_total": 72,
         "kev_total": 1883,
         "sources": [
             "CISA KEV",
@@ -17,6 +17,18 @@
         ]
     },
     "threats": [
+        {
+            "title": "CVE-2026-163802",
+            "severity": "critical",
+            "category": "vulnerability",
+            "summary": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+            "cve": "CVE-2026-163802",
+            "score": 10,
+            "affected": "Multiple platforms",
+            "source": "NVD/NIST",
+            "ts": "2027-01-01T22:19:47.653",
+            "fromNVD": true
+        },
         {
             "title": "CVE-2026-162960",
             "severity": "critical",
@@ -114,29 +126,17 @@
             "fromNVD": true
         },
         {
-            "title": "CVE-2026-162950",
+            "title": "CVE-2026-163799",
             "severity": "critical",
             "category": "vulnerability",
-            "summary": "A weakness has been identified in Tenda AC15 15.03.05.19. Affected by this vulnerability is the function fromSetWirelessRepeat of the file /goform/WifiExtraSet. This manipulation of the argument wpapsk_crypto causes buffer overflow. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks.",
-            "cve": "CVE-2026-162950",
+            "summary": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer sup",
+            "cve": "CVE-2026-163799",
             "score": 9.9000000000000003552713678800500929355621337890625,
             "affected": "Multiple platforms",
             "source": "NVD/NIST",
-            "ts": "2026-12-31T21:18:02.043",
-            "fromNVD": true
-        },
-        {
-            "title": "CVE-2026-162750",
-            "severity": "critical",
-            "category": "vulnerability",
-            "summary": "A security flaw has been discovered in InHand Networks IR302 up to 3.5.119. Affected by this issue is some unknown functionality of the file tcpdump.cgi. Performing a manipulation of the argument iface results in os command injection. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 3.5.120 can resolve ",
-            "cve": "CVE-2026-162750",
-            "score": 9.9000000000000003552713678800500929355621337890625,
-            "affected": "Multiple platforms",
-            "source": "NVD/NIST",
-            "ts": "2026-12-31T11:18:11.893",
+            "ts": "2027-01-01T21:18:03.117",
             "fromNVD": true
         }
     ],
-    "docs": "https://livecve.com/api-docs"
+    "docs": "https://livecve.com/livecve/api-docs"
 }
